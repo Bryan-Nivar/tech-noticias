@@ -1,0 +1,58 @@
+:root {
+    --primary-yellow: #ffc107;
+    --dark-bg: #121212;
+}
+
+body {
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    background-color: var(--dark-bg);
+}
+
+.card {
+    background-color: #1e1e1e;
+    border: 1px solid var(--primary-yellow);
+    transition: transform 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275), box-shadow 0.3s;
+    height: 100%;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 20px rgba(255, 193, 7, 0.3);
+    z-index: 10;
+}
+
+.card-img-top {
+    height: 200px;
+    object-fit: cover;
+    border-bottom: 1px solid var(--primary-yellow);
+}
+
+.card-title {
+    color: var(--primary-yellow);
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.source-badge {
+    font-size: 0.75rem;
+    background: #333;
+    padding: 2px 8px;
+    border-radius: 4px;
+    color: var(--primary-yellow);
+}
+
+.btn-outline-warning:hover {
+    color: #000;
+}
+
+/* Scrollbar personalizada */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #121212;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--primary-yellow);
+    border-radius: 10px;
+}
